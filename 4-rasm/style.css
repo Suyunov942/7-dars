@@ -1,0 +1,158 @@
+
+.a1 {
+    width: 980px;
+    background-color: gray;
+    padding: 24px;
+    border: 3px solid black;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 24px;
+}
+
+.b1 { background-color: rgb(242, 195, 15); }
+.b2 { background-color: rgb(110, 175, 75); }
+.b3 { background-color: rgb(75, 145, 215); }
+.b4 { background-color: rgb(235, 115, 45); }
+.b5 { background-color: rgb(242, 82, 200); }
+
+.b6 {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.a2 {
+    flex: 0.9 1 0%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+.a3 {
+    border: 2px dashed black;
+    border-radius: 8px;
+    padding: 10px;
+    gap: 10px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.a3 > div {
+    flex: 1 1 0%;
+    height: 75px;
+    border: 2px solid black;
+    border-radius: 6px;
+}
+
+.a4 {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 16px;
+}
+
+.a5 {
+    border: 2px dashed black;
+    border-radius: 8px;
+    padding: 10px;
+    gap: 10px;
+    width: 120px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.a5 > div {
+    height: 72px;
+    border: 2px solid black;
+    border-radius: 6px;
+}
+
+.a6 {
+    flex: 1.15 1 0%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+.a7 {
+    width: 100%;
+    border: 2px dashed black;
+    border-radius: 8px;
+    padding: 12px;
+    gap: 10px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.a8 {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 10px;
+    height: 175px;
+}
+
+.b7 {
+    flex: 1 1 0%;
+    border: 2px solid black;
+    border-radius: 6px;
+}
+
+.a9 {
+    flex: 1 1 0%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.b8 {
+    flex: 1 1 0%;
+    border: 2px solid black;
+    border-radius: 6px;
+}
+
+.a10 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.b9 {
+    flex: 1 1 0%;
+    min-width: 85px;
+    height: 68px;
+    border: 2px solid black;
+    border-radius: 6px;
+}
+
+.a11 {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.b10 {
+    flex: 1 1 0%;
+    height: 58px;
+    border: 2px solid black;
+    border-radius: 6px;
+}

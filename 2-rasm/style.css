@@ -1,0 +1,113 @@
+.oyna{
+    width: 500px;
+    height: 800px;
+    background-color: gray;
+    
+    
+    padding: 30px;
+    border: 5px solid rgb(0, 255, 115);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.start{
+    width: 400px;
+    height: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: flex;
+    padding: 10px;
+    flex-wrap: wrap;
+    gap: 8px;
+    border-radius: 10px;
+    justify-content: start;
+
+}
+#a{
+    
+    height: 30px;
+    width: 80px;
+    background-color: brown;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+#b{
+   
+    height: 30px;
+    width: 100px;
+    background-color: brown;
+    border: 2px solid black;   
+    border-radius: 5px; 
+}
+#c{
+
+    height: 30px;
+    width: 70px;
+    background-color: brown;
+    border: 2px solid black;   
+    border-radius: 5px;
+}
+.end{
+    width: 400px;
+    height: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: flex;
+    padding: 10px;
+    gap: 8px;
+    border-radius: 10px;
+    justify-content: end;
+}
+.centr{
+    width: 400px;
+    height: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    
+    display: flex;
+    padding: 10px;
+    
+    gap: 8px;
+    border-radius: 10px;
+    justify-content: center;
+}
+.evenly{
+    width: 400px;
+    height: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+
+    display: flex;
+    padding: 10px;
+  
+    gap: 8px;
+    border-radius: 10px;
+    justify-content: space-evenly;
+}
+.between{
+    width: 400px;
+    height: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    
+    display: flex;
+    padding: 10px;
+    
+    gap: 8px;
+    border-radius: 10px;
+    justify-content: space-between;
+}
+.around{
+    width: 400px;
+    height: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    align-content: space-around;
+    display: flex;
+    padding: 10px;
+    gap: 8px;
+    border-radius: 10px;
+    justify-content: space-around;
+}

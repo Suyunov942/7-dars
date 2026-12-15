@@ -1,0 +1,127 @@
+
+.a1 {
+    width: 1020px;
+    background-color: rgb(89, 10, 138);
+    padding: 30px;
+    border: 5px solid rgb(0, 255, 115);
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.a2 {
+    display: flex;
+    gap: 24px;
+    align-items: stretch;
+}
+
+.a3 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.a4 {
+    flex: 1;
+    display: flex;
+    gap: 14px;
+}
+
+.a5 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.a6 {
+    flex: 1.15;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.a7 {
+    display: flex;
+    gap: 14px;
+}
+
+.a8, .a9 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+.b1, .b2, .b3, .b4, .b5, .b6, .b7, .b8, .b9, .b10, .b11 {
+    border: 2px solid black;
+    border-radius: 6px;
+}
+
+.b1 {
+    height: 75px;
+    background-color: rgb(178, 10, 141);
+}
+
+.b2 {
+    height: 150px;
+    background-color: rgb(212, 184, 22);
+}
+
+.b3 {
+    height: 85px;
+    background-color: rgb(187, 14, 43);
+}
+
+.b4 {
+    flex: 1;
+    min-height: 249px;
+    background-color: aqua;
+}
+
+.b5 {
+    height: 72px;
+    background-color: rgb(205, 66, 23);
+}
+
+.b6 {
+    height: 45px;
+    background-color: aqua;
+}
+
+.b7 {
+    height: 62px;
+    background-color: rgb(255, 195, 0);
+}
+
+.b8 {
+    height: 88px;
+    background-color: aqua;
+}
+
+.b9 {
+    height: 55px;
+    background-color: rgb(255, 195, 0);
+}
+
+.b10 {
+    height: 45px;
+    background-color: rgb(210, 72, 27);
+}
+
+.b11 {
+    height: 82px;
+    background-color: rgb(169, 8, 142);
+}
+
+.b12 {
+    text-align: center;
+    font-size: 140px;
+    font-weight: 1500px;
+    color: rgb(236, 236, 237);
+    letter-spacing: 1px;
+}
